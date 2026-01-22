@@ -53,7 +53,7 @@ const Keypad = () => {
 
                 <Grid size={4}><Button variant="outlined" fullWidth sx={btnStyle} onClick={() => dispatch(addDigit('4'))}>4</Button></Grid>
                 <Grid size={4}><Button variant="outlined" fullWidth sx={btnStyle} onClick={() => dispatch(addDigit('5'))}>5</Button></Grid>
-                <Grid size={4}><Button variant="outlined" fullWidth sx={btnStyle} onClick={() => dispatch(addDigit('6'))}>76</Button></Grid>
+                <Grid size={4}><Button variant="outlined" fullWidth sx={btnStyle} onClick={() => dispatch(addDigit('6'))}>6</Button></Grid>
 
                 <Grid size={4}><Button variant="outlined" fullWidth sx={btnStyle} onClick={() => dispatch(addDigit('1'))}>1</Button></Grid>
                 <Grid size={4}><Button variant="outlined" fullWidth sx={btnStyle} onClick={() => dispatch(addDigit('2'))}>2</Button></Grid>
