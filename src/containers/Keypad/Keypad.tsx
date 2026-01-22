@@ -36,7 +36,7 @@ const Keypad = () => {
                     display: 'flex',
                     justifyContent: 'center',
                     alignItems: 'center',
-                    bgColor: screenColor,
+                    bgcolor: screenColor,
                     color: textColor,
                     transition: '0.3s'
                 }}

@@ -16,16 +16,30 @@ export const keypadSlice = createSlice({
     name: 'keypad',
     initialState,
     reducers: {
+
         addDigit: (state, action: PayloadAction<string>) => {
+
+            if (state.status !== 'idle') {
+                state.value = action.payload;
+                state.status = 'idle';
+                return;
+            }
+
             if (state.value.length < 4) {
                 state.value += action.payload;
-                state.status = 'idle';
             }
         },
+
         removeDigit: (state) => {
+
+            if (state.status !== 'idle') {
+                state.value = '';
+                state.status = 'idle';
+                return;
+            }
             state.value = state.value.slice(0, -1);
-            state.status = 'idle';
         },
+
         checkPin: (state) => {
             if (state.value === CORRECT_PIN) {
                 state.status = 'granted';
