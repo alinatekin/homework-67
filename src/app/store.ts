@@ -1,9 +1,11 @@
 import {configureStore} from "@reduxjs/toolkit";
 import {keypadReducer} from "../containers/Keypad/keypadSlice.ts";
+import {calculatorReducer} from "../containers/Calculator/calculatorSlice.ts";
 
 export const store = configureStore({
     reducer: {
         keypad: keypadReducer,
+        calculator: calculatorReducer,
     },
 });
 
